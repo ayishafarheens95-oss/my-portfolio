@@ -1,0 +1,27 @@
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.tagline {
+  color: gray;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section h2 {
+  color: #007bff;
+}
+
+ul {
+  padding-left: 20px;
+}
